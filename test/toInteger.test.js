@@ -2,7 +2,7 @@ import { expect } from 'chai';
 import toInteger from '../src/toInteger.js';
 
 describe('toInteger', () => {
-    // Human generated test cases
+    // Human made test cases
     it('converts decimal to integer', () => {
         expect(toInteger(3.9)).to.equal(3);
     });
