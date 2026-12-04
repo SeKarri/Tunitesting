@@ -39,7 +39,7 @@ describe('upperFirst', () => {
         expect(upperFirst('hello world')).to.equal('Hello world');
     });
 
-    //AI generated test cases
+    // AI generated test cases
     it('handles whitespace at beginning of string', () => {
         expect(upperFirst(' hello')).to.equal(' hello');
     });

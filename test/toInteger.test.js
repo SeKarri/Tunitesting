@@ -31,7 +31,7 @@ describe('toInteger', () => {
         expect(toInteger(Number.MIN_VALUE)).to.equal(0);
     });
 
-    //AI generated test cases
+    // AI generated test cases
     it('converts decimal string to integer', () => {
         expect(toInteger('3.9')).to.equal(3);
     });
