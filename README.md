@@ -14,6 +14,9 @@ Individuals who remove or modify the license file will also carry the consequenc
 
 
 # Student additions:
+Coverage
+[![Coverage Status](https://coveralls.io/repos/github/SeKarri/Tunitesting/badge.svg?branch=main)](https://coveralls.io/github/SeKarri/Tunitesting?branch=main)
+
 How to run:
 
 1. Install dependencies
