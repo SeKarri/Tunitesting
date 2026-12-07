@@ -60,7 +60,7 @@ describe('filter', () => {
 
     it('uses array parameter in predicate', () => {
         expect(
-            filter([1, 2, 3], (value, array) => value === array[2])
+            filter([1, 2, 3], (value, index, array) => value === array[2])
         ).to.deep.equal([3]);
     });
 
