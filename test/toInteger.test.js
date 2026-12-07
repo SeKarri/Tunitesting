@@ -24,7 +24,7 @@ describe('toInteger', () => {
     });
 
     it('converts decimal close to integer to integer', () => {
-        expect(toInteger(3.9999999999999999999999999)).to.equal(3);
+        expect(toInteger(3.9999999)).to.equal(3);
     });
 
     it('converts Number.MIN_VALUE to zero', () => {
