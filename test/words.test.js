@@ -28,9 +28,9 @@ describe('words', () => {
             .to.deep.equal([]);
     });
 
-    it('extracts words containing numbers', () => {
+    it('separates words and numbers', () => {
         expect(words('test123 hello456'))
-            .to.deep.equal(['test123', 'hello456']);
+            .to.deep.equal(['test', '123', 'hello', '456']);
     });
 
     it('extracts pure numeric values', () => {
